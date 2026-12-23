@@ -1,5 +1,6 @@
 /github_push.bat
 /github_push.local.psd1
+*.ps1
 /AGENTS.md
 /AGENTS_for_Codex.md
 /CLAUDE.md
