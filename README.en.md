@@ -42,7 +42,7 @@ The LED data input threshold depends on the LED model. With a 5 V strip, check i
 | `Space` | Retrigger the current Reactive or Ripple effect. Selecting `2` or `7` also triggers the effect. |
 | `Z` / `z` | Reset the MCU. Press `Esc` first if entering an LED count. |
 
-Letter keys are case-insensitive. Each effect retains its own brightness, speed, and color in RAM. Reset restores the defaults. The LED count is shared across effects. [COUGAR Ultimus Pro manual, page 2](https://cougargaming.com/fileadmin/downloads/USERS_MANUAL/COUGAR%20Ultimus%20Pro_usermanual.pdf)
+Letter keys are case-insensitive. Each effect retains its own brightness, speed, and color in RAM. Reset restores the defaults. The LED count is shared across effects.
 
 The terminal reports the active effect and its settings, followed by the value applied for each adjustment. From the defaults, pressing `7`, `+`, `F`, `C`, and `Space` yields the following output.
 

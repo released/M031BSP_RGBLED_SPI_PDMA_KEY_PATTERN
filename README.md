@@ -42,7 +42,7 @@ LED 資料輸入的高電位門檻依燈珠型號而定。使用 5 V LED 時，�
 | `Space` | 重新觸發目前的 Reactive 或 Ripple。按 `2` 或 `7` 選取時也會直接觸發。 |
 | `Z` / `z` | 重啟 MCU。若正在輸入 LED 顆數，先按 `Esc` 離開輸入模式。 |
 
-字母鍵接受大小寫。亮度、速度和顏色由各燈效分別保存於 RAM，切換燈效後可沿用，重啟後恢復預設值。LED 顆數由所有燈效共用。參考 [COUGAR Ultimus Pro 手冊第 2 頁](https://cougargaming.com/fileadmin/downloads/USERS_MANUAL/COUGAR%20Ultimus%20Pro_usermanual.pdf)。
+字母鍵接受大小寫。亮度、速度和顏色由各燈效分別保存於 RAM，切換燈效後可沿用，重啟後恢復預設值。LED 顆數由所有燈效共用。
 
 UART 終端會回報按鍵結果。切換燈效時顯示名稱及目前設定，調整時顯示實際套用的值。例如按下 `7`、`+`、`F`、`C`、`Space` 時會依序顯示下列訊息。
 
